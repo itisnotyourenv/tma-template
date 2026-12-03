@@ -91,7 +91,7 @@ jobs:
         TEST_DATABASE_URL: postgresql+asyncpg://test_user:test_password@localhost:5432/test_db
         
     - name: Upload coverage to Codecov
-      uses: codecov/codecov-action@v4
+      uses: codecov/codecov-action@v7
       with:
         file: ./coverage.xml
         flags: unittests
